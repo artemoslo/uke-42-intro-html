@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min side</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        table, th, td {
+            border: 1px solid;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="text-align:center;">Det er min enkel HTML-side</h1>
+        <hr>
+    </header>
+    <main>
+        <h2 style="text-align:center;">Velkommen til min side!</h2>
+        <blockquote cite="https://kuben.vgs.no/" style="color: blue;text-align:center;"><em>Juleferie 22.12-2.1</em></blockquote>
+        <hr>
+
+        <b style="font-size:30px;">Jeg heter <mark>Artem</mark></b>
+        <ul>
+            <li style="font-size:20px; color: rgb(255, 0, 0);">Jeg er <s>19 år</s> 20 år gammel</li>
+            <li style="font-size:20px; color: rgb(255, 0, 0);">Jeg er på IMF klassen</li>
+        </ul>
+        <hr>
+
+        <button><strong>Klikk her!</strong></button>
+
+        <p>Fint kvadrat nede</p>
+        <canvas id="myCanvas" width="200" height="100" style="border:1px solid #000000;">
+        </canvas>
+
+ <form action="">
+ <fieldset>
+  <legend>Hvem er du ?:</legend>
+  <label for="fname">First name:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+  <label for="lname">Last name:</label>
+  <input type="text" id="lname" name="lname"><br><br>
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email"><br><br>
+  <label for="birthday">Birthday:</label>
+  <input type="date" id="birthday" name="birthday"><br><br>
+  <input type="submit" value="Submit">
+ </fieldset>
+</form>
+        <hr>
+
+        <form action="">
+  <label for="cars">Hva er favorittbilen din:</label>
+  <select name="cars" id="cars">
+    <optgroup label="Swedish Cars">
+      <option value="volvo">Volvo</option>
+      <option value="saab">Saab</option>
+    </optgroup>
+    <optgroup label="German Cars">
+      <option value="mercedes">Mercedes</option>
+      <option value="audi">Audi</option>
+    </optgroup>
+  </select>
+  <br><br>
+  <input type="submit" value="Submit">
+</form>
+<hr>
+
+<h1>Fredag skoleplan</h1>
+<table>
+    <tr>
+     <th>Fag</th>
+     <th>Tid</th>
+    </tr>
+    <tr>
+        <td>Yrkesfaglig fordypning vg1</td>
+        <td>8:45-10:15</td>
+    </tr>
+        <tr>
+        <td>Yrkesfaglig fordypning vg1</td>
+        <td>10:30-12:00</td>
+    </tr>
+        <tr>
+        <td>Yrkesfaglig fordypning vg1</td>
+        <td>12:45-14:15</td>
+    </tr>
+</table>
+<hr>
+
+<p style="font-size:30px;">Tip for å brukke PC</p>
+<label for="disk_d">If Disk usage looks like that:</label>
+<meter id="disk_d" value="0.9">90%</meter><br>
+
+<label for="disk_c">You should delite files and make it look like this:</label>
+<meter id="disk_c" value="2" min="0" max="10"></meter><br>
+<p style="font-size:25px;"><u><strong>If disk have more space, PC will work better!</strong></u></p>
+<hr>
+
+
+        <picture>
+            <source srcset="" type="image/webp">
+            <img src="" alt="">
+        </picture>
+    </main>
+
+    <footer>
+        
+        <svg width="100" height="100">
+  <circle cx="50" cy="50" r="40" stroke="green" stroke-width="4" fill="yellow" />
+        </svg>
+        
+        <p>Høre på musikk:</p>
+        <iframe width="420" height="315"
+src="https://www.youtube.com/embed/tgbNymZ7vqY">
+</iframe>
+<hr>
+    </footer>
+</body>
+</html>
